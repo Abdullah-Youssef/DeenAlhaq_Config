@@ -895,8 +895,8 @@
       "flavor": "khutab_al_shaarawy",
       "name": "خطب الشعراوي بدون نت",
       "android": {
-        "latest_version_name": "5.0.2",
-        "latest_version_code": 7,
+        "latest_version_name": "5.0.3",
+        "latest_version_code": 8,
         "min_version_code": 0
       },
       "ios": {
