@@ -55,8 +55,8 @@
       "flavor": "abdulbari_althubaiti",
       "name": "عبدالبارئ الثبيتي بدون نت",
       "android": {
-        "latest_version_name": "2.0.2",
-        "latest_version_code": 4,
+        "latest_version_name": "2.0.3",
+        "latest_version_code": 5,
         "min_version_code": 0
       },
       "ios": {
@@ -85,8 +85,8 @@
       "flavor": "abdullah_al_mousa",
       "name": "عبدالله الموسى بدون نت",
       "android": {
-        "latest_version_name": "5.0.2",
-        "latest_version_code": 7,
+        "latest_version_name": "5.0.3",
+        "latest_version_code": 8,
         "min_version_code": 0
       },
       "ios": {
@@ -115,8 +115,8 @@
       "flavor": "abdullah_basfer",
       "name": "عبدالله بصفر بدون نت",
       "android": {
-        "latest_version_name": "2.0.2",
-        "latest_version_code": 4,
+        "latest_version_name": "2.0.3",
+        "latest_version_code": 5,
         "min_version_code": 0
       },
       "ios": {
@@ -145,8 +145,8 @@
       "flavor": "abdulmuhsin_alqasim",
       "name": "عبدالمحسن القاسم بدون نت",
       "android": {
-        "latest_version_name": "2.0.2",
-        "latest_version_code": 4,
+        "latest_version_name": "2.0.3",
+        "latest_version_code": 5,
         "min_version_code": 0
       },
       "ios": {
@@ -205,8 +205,8 @@
       "flavor": "afifi_mohammed_taj",
       "name": "عفيفي محمد تاج بدون نت",
       "android": {
-        "latest_version_name": "2.0.2",
-        "latest_version_code": 4,
+        "latest_version_name": "2.0.3",
+        "latest_version_code": 5,
         "min_version_code": 0
       },
       "ios": {
@@ -385,8 +385,8 @@
       "flavor": "al_naqshbandi",
       "name": "ابتهالات النقشبندي بدون نت",
       "android": {
-        "latest_version_name": "5.0.2",
-        "latest_version_code": 7,
+        "latest_version_name": "5.0.3",
+        "latest_version_code": 8,
         "min_version_code": 0
       },
       "ios": {
@@ -565,8 +565,8 @@
       "flavor": "ameer_shamim",
       "name": "عمير شميم بدون نت",
       "android": {
-        "latest_version_name": "5.0.2",
-        "latest_version_code": 7,
+        "latest_version_name": "5.0.3",
+        "latest_version_code": 8,
         "min_version_code": 0
       },
       "ios": {
@@ -610,8 +610,8 @@
       "flavor": "anas_jalhoum",
       "name": "انس جلهوم بدون نت",
       "android": {
-        "latest_version_name": "5.0.2",
-        "latest_version_code": 7,
+        "latest_version_name": "5.0.3",
+        "latest_version_code": 8,
         "min_version_code": 0
       },
       "ios": {
@@ -640,8 +640,8 @@
       "flavor": "anashid_al_muqit",
       "name": "أناشيد محمد المقيط",
       "android": {
-        "latest_version_name": "5.0.2",
-        "latest_version_code": 7,
+        "latest_version_name": "5.0.3",
+        "latest_version_code": 8,
         "min_version_code": 0
       },
       "ios": {
@@ -685,8 +685,8 @@
       "flavor": "belal_darbali",
       "name": "بلال دربالي بدون نت",
       "android": {
-        "latest_version_name": "2.0.2",
-        "latest_version_code": 4,
+        "latest_version_name": "2.0.3",
+        "latest_version_code": 5,
         "min_version_code": 0
       },
       "ios": {
@@ -775,8 +775,8 @@
       "flavor": "hosary",
       "name": "محمود خليل الحصرى بدون نت",
       "android": {
-        "latest_version_name": "5.0.3",
-        "latest_version_code": 11,
+        "latest_version_name": "5.0.4",
+        "latest_version_code": 12,
         "min_version_code": 0
       },
       "ios": {
@@ -820,8 +820,8 @@
       "flavor": "ilyas_hajri",
       "name": "الياس حجري بدون نت",
       "android": {
-        "latest_version_name": "2.0.2",
-        "latest_version_code": 4,
+        "latest_version_name": "2.0.3",
+        "latest_version_code": 5,
         "min_version_code": 0
       },
       "ios": {
@@ -910,8 +910,8 @@
       "flavor": "khutab_al_shanqity",
       "name": "خطب محمد الشنقيطي بدون نت",
       "android": {
-        "latest_version_name": "2.0.2",
-        "latest_version_code": 4,
+        "latest_version_name": "2.0.3",
+        "latest_version_code": 5,
         "min_version_code": 0
       },
       "ios": {
@@ -955,8 +955,8 @@
       "flavor": "mohamed_hady_toure",
       "name": "محمد الهادي توري بدون نت",
       "android": {
-        "latest_version_name": "2.0.2",
-        "latest_version_code": 4,
+        "latest_version_name": "2.0.3",
+        "latest_version_code": 5,
         "min_version_code": 0
       },
       "ios": {
@@ -1000,8 +1000,8 @@
       "flavor": "mohammad_hussein_amer",
       "name": "محمد حسين عامر بدون نت",
       "android": {
-        "latest_version_name": "2.0.2",
-        "latest_version_code": 4,
+        "latest_version_name": "2.0.3",
+        "latest_version_code": 5,
         "min_version_code": 0
       },
       "ios": {
@@ -1030,8 +1030,8 @@
       "flavor": "mohammad_taha_aljunaid",
       "name": "محمد طه الجنيد بدون نت",
       "android": {
-        "latest_version_name": "2.0.2",
-        "latest_version_code": 4,
+        "latest_version_name": "2.0.3",
+        "latest_version_code": 5,
         "min_version_code": 0
       },
       "ios": {
@@ -1060,8 +1060,8 @@
       "flavor": "mohammed_al_faqih",
       "name": "محمد الفقيه بدون نت",
       "android": {
-        "latest_version_name": "5.0.2",
-        "latest_version_code": 7,
+        "latest_version_name": "5.0.3",
+        "latest_version_code": 8,
         "min_version_code": 0
       },
       "ios": {
@@ -1180,8 +1180,8 @@
       "flavor": "nasreddin_tobar",
       "name": "نصر الدين طوبار بدون نت",
       "android": {
-        "latest_version_name": "5.0.2",
-        "latest_version_code": 7,
+        "latest_version_name": "5.0.3",
+        "latest_version_code": 8,
         "min_version_code": 0
       },
       "ios": {
@@ -1240,8 +1240,8 @@
       "flavor": "raad_alkurdi",
       "name": "رعد الكردي بدون نت",
       "android": {
-        "latest_version_name": "5.0.3",
-        "latest_version_code": 11,
+        "latest_version_name": "5.0.4",
+        "latest_version_code": 12,
         "min_version_code": 0
       },
       "ios": {
@@ -1300,8 +1300,8 @@
       "flavor": "ruqyah_shareia",
       "name": "الرقية الشرعية الشاملة بدون نت",
       "android": {
-        "latest_version_name": "5.0.2",
-        "latest_version_code": 7,
+        "latest_version_name": "5.0.3",
+        "latest_version_code": 8,
         "min_version_code": 0
       },
       "ios": {
@@ -1360,8 +1360,8 @@
       "flavor": "shaban_al_sayyad",
       "name": "شعبان الصياد بدون نت",
       "android": {
-        "latest_version_name": "5.0.2",
-        "latest_version_code": 7,
+        "latest_version_name": "5.0.3",
+        "latest_version_code": 8,
         "min_version_code": 0
       },
       "ios": {
@@ -1465,8 +1465,8 @@
       "flavor": "yahya_hawwa",
       "name": "يحيى حوى بدون نت",
       "android": {
-        "latest_version_name": "5.0.2",
-        "latest_version_code": 7,
+        "latest_version_name": "5.0.3",
+        "latest_version_code": 8,
         "min_version_code": 0
       },
       "ios": {
