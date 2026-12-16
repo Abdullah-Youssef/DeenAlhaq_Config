@@ -1150,8 +1150,8 @@
       "flavor": "muhadarat_nabil_al_awadi",
       "name": "محاضرات نبيل العوضي",
       "android": {
-        "latest_version_name": "5.0.2",
-        "latest_version_code": 7,
+        "latest_version_name": "5.0.3",
+        "latest_version_code": 8,
         "min_version_code": 0
       },
       "ios": {
