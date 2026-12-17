@@ -40,8 +40,8 @@
       "flavor": "abdulaziz_alahmad",
       "name": "عبدالعزيز الأحمد بدون نت",
       "android": {
-        "latest_version_name": "2.0.2",
-        "latest_version_code": 4,
+        "latest_version_name": "2.0.3",
+        "latest_version_code": 5,
         "min_version_code": 0
       },
       "ios": {
@@ -460,8 +460,8 @@
       "flavor": "alarifi_qisas_alianbia",
       "name": "العريفي قصص الانبياء بدون نت",
       "android": {
-        "latest_version_name": "5.0.2",
-        "latest_version_code": 7,
+        "latest_version_name": "5.0.3",
+        "latest_version_code": 8,
         "min_version_code": 0
       },
       "ios": {
@@ -970,8 +970,8 @@
       "flavor": "mohamed_osman",
       "name": "محمد عثمان حاج علي بدون نت",
       "android": {
-        "latest_version_name": "2.0.2",
-        "latest_version_code": 4,
+        "latest_version_name": "2.0.3",
+        "latest_version_code": 5,
         "min_version_code": 0
       },
       "ios": {
